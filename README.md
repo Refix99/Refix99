@@ -1,18 +1,66 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is NOPPHANAT MUNGCHAI
-==========================================================================================================================================
+<div align="center">
 
-Student | CS @ Kasetsart University
------------------------------------
+# Hi, I'm Nopphanat Mungchai
 
-### Skills
+**Computer Science Student @ Kasetsart University**  
+Building practical web applications, full-stack systems, and clean user experiences.
 
-
-<p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" title="Python"/></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" title="Java"/></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" title="JavaScript"/></a><a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rlang-colored.svg" width="36" height="36" alt="rlang" title="rlang"/></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" title="C"/></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" title="C++"/></a><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" title="C#"/></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" width="36" height="36" alt="VS Code" title="VS Code"/></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" title="HTML5"/></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" title="CSS3"/></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" title="Photoshop"/></a><a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored.svg" width="36" height="36" alt="Premiere Pro" title="Premiere Pro"/></a><a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored.svg" width="36" height="36" alt="MacOS" title="MacOS"/></a>
+<p align="center">
+  <a href="https://github.com/Refix99"><img src="https://img.shields.io/badge/GitHub-Refix99-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://discord.com/users/.refixx"><img src="https://img.shields.io/badge/Discord-.refixx-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://www.instagram.com/_defnopphanat/"><img src="https://img.shields.io/badge/Instagram-_defnopphanat-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
+</div>
 
-### Socials
+---
 
-<p align="left"> <a href="https://discord.com/users/.refixx" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" alt="Discord" title="Discord" /> </picture> </a> <a href="https://www.github.com/Refix99" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="Github" title="Github" /> </picture> </a> <a href="https://www.instagram.com/_defnopphanat/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" alt="Instragram" title="Instragram" /> </picture> </a></p>
+### About Me
 
+- Computer Science undergraduate at **Kasetsart University**
+- Passionate about full-stack web development, real-time systems, and UI/UX craft
+- Currently building **Zero-Waste Restaurant POS** — a real-time POS & inventory platform designed to reduce food waste
+
+---
+
+### Featured Project
+
+<table>
+  <tr>
+    <td width="100%">
+      <strong>zero-waste-promo — Smart Zero-Waste Restaurant POS</strong><br />
+      Full-stack restaurant POS featuring real-time Kitchen Display (KDS), FEFO batch stock deduction, automated Flash Sale drafting, QR table ordering, PromptPay checkout, offline IndexedDB queue, and LINE OA Flex Message alerts.<br /><br />
+      <code>React 19</code> <code>Vite</code> <code>Supabase</code> <code>PostgreSQL</code> <code>LINE Messaging API</code> <code>Vercel</code><br /><br />
+      <a href="https://zero-waste-pos-demo.vercel.app/">Live Demo</a> &nbsp;·&nbsp;
+      <a href="https://zero-waste-pos-demo.vercel.app/?table=1">QR Menu Demo</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Tech Stack
+
+#### Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,js,c,cpp,cs,r,html,css" alt="Languages" />
+</p>
+
+#### Frameworks, Backend & Cloud
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,vite,supabase,postgres,vercel,git,github" alt="Frameworks & Backend" />
+</p>
+
+#### Tools & Creative
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,ps,pr,apple" alt="Tools & Creative" />
+</p>
+
+---
+
+### GitHub Overview
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Refix99&show_icons=true&hide_border=true&bg_color=00000000&title_color=24613b&icon_color=4d8b55&text_color=768877" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Refix99&layout=compact&hide_border=true&bg_color=00000000&title_color=24613b&text_color=768877" alt="Top Languages" />
+</div>
